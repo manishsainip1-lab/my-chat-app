@@ -90,7 +90,7 @@ export function UploadZone() {
           ${uploadStatus !== "idle" ? "cursor-default" : ""}
         `}
       >
-        <input {...getInputProps()} webkitdirectory="" directory="" multiple />
+ <input {...getInputProps()} multiple />
         
         <AnimatePresence mode="wait">
           {uploadStatus === "idle" && (
